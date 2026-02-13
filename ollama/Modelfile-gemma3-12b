@@ -1,0 +1,2 @@
+FROM https://pub-1b91f911bae94fb396df18b48984a46c.r2.dev/gemma-3-12b-it-q4_0.gguf
+PARAMETER num_ctx 8192
